@@ -1,0 +1,58 @@
+== Accesses per function in hashmap ==
+function                    refs  misses    cold   hit-MRU
+insert                       378       3       0       348
+display                      199       0       0       171
+delete                        33       0       0        32
+deregister_tm_clones           1       0       0         1
+main                          50       1       0        45
+hashCode                      75       0       0        75
+_fini                          1       0       0         1
+_start                         5       0       0         4
+__do_global_dtors_aux          6       0       0         5
+.plt.sec                      44       0       0         1
+.plt                          20       0       0        16
+_init                          2       0       0         1
+search                        54       0       0        51
+register_tm_clones             1       0       0         1
+
+== Accesses per malloc'd object in hashmap ==
+  1  0x4052a0  refs=3     misses=0   cold=0
+  2  0x4052c0  refs=4     misses=0   cold=0
+  3  0x4052e0  refs=7     misses=1   cold=1
+  4  0x405310  refs=8     misses=0   cold=0
+  5  0x405330  refs=7     misses=1   cold=1
+  6  0x405360  refs=7     misses=0   cold=0
+  7  0x405380  refs=7     misses=0   cold=0
+  8  0x4053a0  refs=6     misses=0   cold=0
+  9  0x4053c0  refs=7     misses=1   cold=1
+ 10  0x4053f0  refs=5     misses=0   cold=0
+ 11  0x405410  refs=4     misses=0   cold=0
+ 12  0x405430  refs=4     misses=0   cold=0
+ 13  0x405450  refs=8     misses=0   cold=0
+ 14  0x405470  refs=7     misses=1   cold=1
+ 15  0x4054a0  refs=4     misses=0   cold=0
+ 16  0x4054c0  refs=4     misses=0   cold=0
+ 17  0x4054e0  refs=8     misses=0   cold=0
+ 18  0x405500  refs=117   misses=3   cold=3
+
+== Accesses per hashArray slot (hashArray at 0x404060) ==
+slot  0  refs=1    misses=0 cold=0
+slot  1  refs=5    misses=1 cold=1
+slot  2  refs=13   misses=0 cold=0
+slot  3  refs=11   misses=0 cold=0
+slot  4  refs=11   misses=1 cold=0
+slot  5  refs=9    misses=0 cold=0
+slot  6  refs=7    misses=0 cold=0
+slot  7  refs=5    misses=0 cold=0
+slot  8  refs=1    misses=0 cold=0
+slot  9  refs=1    misses=0 cold=0
+slot 10  refs=1    misses=0 cold=0
+slot 11  refs=1    misses=0 cold=0
+slot 12  refs=5    misses=1 cold=0
+slot 13  refs=5    misses=0 cold=0
+slot 14  refs=5    misses=0 cold=0
+slot 15  refs=1    misses=0 cold=0
+slot 16  refs=1    misses=0 cold=0
+slot 17  refs=13   misses=0 cold=0
+slot 18  refs=14   misses=0 cold=0
+slot 19  refs=2    misses=0 cold=0
