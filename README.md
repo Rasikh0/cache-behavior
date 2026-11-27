@@ -1,13 +1,6 @@
 # Dynamic Instrumentation and Cache Behavior with Intel Pin
 
-Homework 2. We use Intel Pin 4.4 and the course cache simulator to (1) trace how the simulator handles memory accesses and measure its overhead, (2) study how block size, capacity and associativity affect misses, (3) examine the locality of a linked list and a hash map, and (4) reduce misses in matrix multiplication with loop tiling.
-
-## Authors
-
-| Name | UNI | Parts | Time spent |
-|---|---|---|---|
-| Arthur Roshal | ar4857 | 1–2 | 3–9 pm 10/22/26; 12–1:30 pm and 2:30–4:30 pm 10/23/26 |
-| Fara Rasikh | fr2559 | 3–4 | 6–11 pm 10/22/26 |
+We use Intel Pin 4.4 and the course cache simulator to (1) trace how the simulator handles memory accesses and measure its overhead, (2) study how block size, capacity and associativity affect misses, (3) examine the locality of a linked list and a hash map, and (4) reduce misses in matrix multiplication with loop tiling.
 
 ## Repository contents
 
