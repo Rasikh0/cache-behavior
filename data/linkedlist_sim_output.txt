@@ -1,0 +1,9 @@
+L1 Data (config)	 Size: 32(KB)	 Line size: 64(B)	 Associativity: 8	 Num sets: 64
+
+Element Not Found
+Element Found
+The list is 5 10 22 7 9 2 11 11 77 62 29 
+
+L1 Data (hit/miss)	 Instructions: 130353	 References: 45341	 Miss rate: 0.0337	 MPKI: 11.7297
+       Total         Cold     Capacity      Mapping  Replacement 
+        1529         1318            0           10          201 

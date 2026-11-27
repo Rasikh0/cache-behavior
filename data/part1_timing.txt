@@ -1,0 +1,28 @@
+== native ==
+
+real	0m0.003s
+user	0m0.001s
+sys	0m0.002s
+== Pin, no tool ==
+
+real	0m0.430s
+user	0m0.279s
+sys	0m0.110s
+== Pin + inscount0 (one trivial call per instruction) ==
+
+real	0m0.666s
+user	0m0.511s
+sys	0m0.113s
+== Pin + cache simulator ==
+L1 Data (config)	 Size: 32(KB)	 Line size: 64(B)	 Associativity: 8	 Num sets: 64
+
+checksum: 833250000
+A=0x62ea537de8c0 B=0x62ea537d4c80 C=0x62ea537cb040
+
+L1 Data (hit/miss)	 Instructions: 7352258	 References: 2101069	 Miss rate: 0.0323	 MPKI: 9.2263
+       Total         Cold     Capacity      Mapping  Replacement 
+       67834         3188        16372         1999        46275 
+
+real	0m19.414s
+user	0m18.972s
+sys	0m0.396s
